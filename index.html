@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do List</title>
+    <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+    <h1 >Welcome to my To Do List</h1>
+    <div id="input-section">
+    <input type="text" name="listitem" id="listitem">
+    <button class="butt" onclick="AddToList()">ADD</button>
+    </div>
+    <ul id="to-do-list">
+      
+    </ul>
+    <form id="signup" action="#">
+        <h2>signup form</h2>
+
+        <label for="name">Name</label>
+        <input type="text" value="name" placeholder="enter your name" id="name">
+        <br>
+        <label for="email">Email</label>
+        <input type="email" placeholder="enter your email" id="email">
+        <br>
+        <label for="pass">Password</label>
+        <input type="password" id="pass">
+        <br>
+        <div class="loggin-toggle">
+        <button type="submit">Signup</button>
+            <p>have already account?</p>
+            <button id="login-toggle" type="button" onclick="login_form_toggler()">Login here</button>
+        </div>
+    </form>
+    <form id="login" action="#">
+        <h2>Login form</h2>
+
+        <label for="emaill">Email</label>
+        <input type="email" placeholder="enter your email" id="login_emaill">
+        <br>
+        <label for="password">Password</label>
+        <input type="password" id="login_password">
+        <br>
+        <div class="loggin-toggle">
+        <button type="button" onclick="validate_email()">Login</button>
+            <p>Dont't have account?</p>
+            <button type="button" onclick="signup_form_toggler()">Signup here</button>
+        </div>
+    </form>
+    
+    
+    <script src="./index.js"></script>
+</body>
+</html>
